@@ -1,0 +1,976 @@
+[
+  {
+    "service_id": "srv_1001",
+    "name": "Tap Repair",
+    "description": "Fix leaking or broken tap, mixer, or faucet with guaranteed service.",
+    "category": {
+      "category_id": "1",
+      "name": "Plumbing"
+    },
+    "subcategory": {
+      "subcategory_id": "101",
+      "name": "Tap & Mixer"
+    },
+    "pricing": {
+      "base_price": 129.0,
+      "currency": "INR",
+      "base_duration_minutes": 30,
+      "rules": [
+        {
+          "rule_type": "FIXED",
+          "value": 129.0,
+          "notes": "Base price for up to 30 minutes"
+        },
+        {
+          "rule_type": "HOURLY",
+          "value": 200.0,
+          "notes": "Additional hourly charge"
+        },
+        {
+          "rule_type": "PARTS",
+          "value": null,
+          "notes": "Extra cost if replacement parts needed"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["Wrench", "Screwdriver", "Plumbing tape"],
+      "materials": ["Tap cartridge", "Rubber washers"]
+    },
+    "availability": [
+      {
+        "city_id": "21",
+        "city_name": "Bangalore",
+        "time_slots": ["10:00-12:00", "12:00-14:00", "16:00-18:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Guarantee",
+        "details": "30-day post-service guarantee"
+      },
+      {
+        "policy_type": "Damage cover",
+        "details": "Protection up to ₹10,000"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "service_id": "srv_1002",
+    "name": "Bathroom Deep Cleaning",
+    "description": "Complete deep cleaning of bathroom including tiles, WC, sink, and fittings.",
+    "category": {
+      "category_id": "2",
+      "name": "Cleaning"
+    },
+    "subcategory": {
+      "subcategory_id": "201",
+      "name": "Bathroom Cleaning"
+    },
+    "pricing": {
+      "base_price": 499.0,
+      "currency": "INR",
+      "base_duration_minutes": 60,
+      "rules": [
+        {
+          "rule_type": "FIXED",
+          "value": 499.0,
+          "notes": "For one standard bathroom"
+        },
+        {
+          "rule_type": "PER_UNIT",
+          "value": 450.0,
+          "notes": "Each additional bathroom"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["Scrubber", "Gloves", "Vacuum cleaner"],
+      "materials": ["Bathroom cleaner", "Disinfectant"]
+    },
+    "availability": [
+      {
+        "city_id": "11",
+        "city_name": "Delhi",
+        "time_slots": ["09:00-11:00", "11:00-13:00", "15:00-17:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Satisfaction",
+        "details": "Re-clean within 24 hours if not satisfied"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "service_id": "srv_1003",
+    "name": "AC Service",
+    "description": "Complete AC service including filter cleaning, cooling coil wash, and gas level check.",
+    "category": {
+      "category_id": "3",
+      "name": "Appliances"
+    },
+    "subcategory": {
+      "subcategory_id": "301",
+      "name": "AC"
+    },
+    "pricing": {
+      "base_price": 599.0,
+      "currency": "INR",
+      "base_duration_minutes": 45,
+      "rules": [
+        {
+          "rule_type": "WINDOW_AC",
+          "value": 499.0,
+          "notes": "Service charge for window AC"
+        },
+        {
+          "rule_type": "SPLIT_AC",
+          "value": 599.0,
+          "notes": "Service charge for split AC"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["Vacuum pump", "Pressure washer"],
+      "materials": ["Cleaning foam", "Gas refill (if required)"]
+    },
+    "availability": [
+      {
+        "city_id": "31",
+        "city_name": "Mumbai",
+        "time_slots": ["10:00-12:00", "14:00-16:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Warranty",
+        "details": "7-day service warranty"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "service_id": "srv_1004",
+    "name": "Sofa Cleaning",
+    "description": "Vacuuming, shampooing, and deep cleaning of sofa upholstery.",
+    "category": {
+      "category_id": "2",
+      "name": "Cleaning"
+    },
+    "subcategory": {
+      "subcategory_id": "202",
+      "name": "Sofa & Upholstery"
+    },
+    "pricing": {
+      "base_price": 999.0,
+      "currency": "INR",
+      "base_duration_minutes": 90,
+      "rules": [
+        {
+          "rule_type": "PER_SEATER",
+          "value": 150.0,
+          "notes": "Price per sofa seat"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["Vacuum cleaner", "Foam sprayer"],
+      "materials": ["Shampoo liquid", "Fabric protector"]
+    },
+    "availability": [
+      {
+        "city_id": "21",
+        "city_name": "Bangalore",
+        "time_slots": ["09:00-11:00", "13:00-15:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Satisfaction",
+        "details": "Re-clean within 24 hours if not satisfied"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "service_id": "srv_1005",
+    "name": "Haircut at Home",
+    "description": "Professional haircut service at your home with hygienic tools.",
+    "category": {
+      "category_id": "4",
+      "name": "Salon for Men"
+    },
+    "subcategory": {
+      "subcategory_id": "401",
+      "name": "Haircut"
+    },
+    "pricing": {
+      "base_price": 249.0,
+      "currency": "INR",
+      "base_duration_minutes": 40,
+      "rules": [
+        {
+          "rule_type": "FIXED",
+          "value": 249.0,
+          "notes": "Single person haircut"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["Scissors", "Trimmer"],
+      "materials": ["Hair cape", "Disinfectant spray"]
+    },
+    "availability": [
+      {
+        "city_id": "11",
+        "city_name": "Delhi",
+        "time_slots": ["10:00-13:00", "15:00-18:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Hygiene",
+        "details": "Tools sanitized before use"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "service_id": "srv_1006",
+    "name": "Pedicure & Manicure",
+    "description": "Professional pedicure and manicure service at home.",
+    "category": {
+      "category_id": "5",
+      "name": "Salon for Women"
+    },
+    "subcategory": {
+      "subcategory_id": "501",
+      "name": "Nail Care"
+    },
+    "pricing": {
+      "base_price": 799.0,
+      "currency": "INR",
+      "base_duration_minutes": 90,
+      "rules": [
+        {
+          "rule_type": "COMBO",
+          "value": 799.0,
+          "notes": "Both pedicure and manicure"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["Nail cutter", "Buffer", "Foot scrubber"],
+      "materials": ["Cuticle cream", "Nail polish", "Moisturizer"]
+    },
+    "availability": [
+      {
+        "city_id": "31",
+        "city_name": "Mumbai",
+        "time_slots": ["11:00-13:00", "14:00-16:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Hygiene",
+        "details": "Disposable kits provided"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "service_id": "srv_1007",
+    "name": "House Painting",
+    "description": "Professional painting service with Asian Paints and dust-free process.",
+    "category": {
+      "category_id": "6",
+      "name": "Painting"
+    },
+    "subcategory": {
+      "subcategory_id": "601",
+      "name": "Interior Painting"
+    },
+    "pricing": {
+      "base_price": 6999.0,
+      "currency": "INR",
+      "base_duration_minutes": 600,
+      "rules": [
+        {
+          "rule_type": "PER_ROOM",
+          "value": 2499.0,
+          "notes": "Charges per standard room"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["Paint roller", "Brush", "Spray gun"],
+      "materials": ["Asian Paints", "Primer", "Putty"]
+    },
+    "availability": [
+      {
+        "city_id": "21",
+        "city_name": "Bangalore",
+        "time_slots": ["09:00-18:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Warranty",
+        "details": "2-year paint durability warranty"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "service_id": "srv_1008",
+    "name": "Cockroach & Ant Control",
+    "description": "Safe herbal pest control treatment for cockroaches and ants.",
+    "category": {
+      "category_id": "7",
+      "name": "Pest Control"
+    },
+    "subcategory": {
+      "subcategory_id": "701",
+      "name": "Cockroach & Ant"
+    },
+    "pricing": {
+      "base_price": 899.0,
+      "currency": "INR",
+      "base_duration_minutes": 60,
+      "rules": [
+        {
+          "rule_type": "1BHK",
+          "value": 899.0,
+          "notes": "Standard charge for 1BHK"
+        },
+        {
+          "rule_type": "2BHK",
+          "value": 1099.0,
+          "notes": "Standard charge for 2BHK"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["Sprayer", "Protective gloves"],
+      "materials": ["Herbal pest control gel", "Disinfectant"]
+    },
+    "availability": [
+      {
+        "city_id": "11",
+        "city_name": "Delhi",
+        "time_slots": ["09:00-12:00", "13:00-16:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Guarantee",
+        "details": "90-day cockroach-free guarantee"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "service_id": "srv_1009",
+    "name": "Electrician - Fan Repair",
+    "description": "Ceiling fan installation and repair service with safety assurance.",
+    "category": {
+      "category_id": "8",
+      "name": "Electrician"
+    },
+    "subcategory": {
+      "subcategory_id": "801",
+      "name": "Fan & Lights"
+    },
+    "pricing": {
+      "base_price": 149.0,
+      "currency": "INR",
+      "base_duration_minutes": 30,
+      "rules": [
+        {
+          "rule_type": "INSTALLATION",
+          "value": 249.0,
+          "notes": "Fan installation charges"
+        },
+        {
+          "rule_type": "REPAIR",
+          "value": 149.0,
+          "notes": "Repair charges excluding parts"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["Tester", "Screwdriver", "Pliers"],
+      "materials": ["Fan capacitor", "Wires"]
+    },
+    "availability": [
+      {
+        "city_id": "31",
+        "city_name": "Mumbai",
+        "time_slots": ["10:00-12:00", "16:00-18:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Warranty",
+        "details": "7-day service warranty"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "service_id": "srv_1010",
+    "name": "Washing Machine Repair",
+    "description": "Front-load and top-load washing machine repair and servicing.",
+    "category": {
+      "category_id": "3",
+      "name": "Appliances"
+    },
+    "subcategory": {
+      "subcategory_id": "302",
+      "name": "Washing Machine"
+    },
+    "pricing": {
+      "base_price": 299.0,
+      "currency": "INR",
+      "base_duration_minutes": 45,
+      "rules": [
+        {
+          "rule_type": "INSPECTION",
+          "value": 299.0,
+          "notes": "Visit and inspection charges"
+        },
+        {
+          "rule_type": "REPAIR",
+          "value": null,
+          "notes": "Repair charges based on issue"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["Multimeter", "Spanner set"],
+      "materials": ["Belts", "Motors", "Sensors"]
+    },
+    "availability": [
+      {
+        "city_id": "21",
+        "city_name": "Bangalore",
+        "time_slots": ["11:00-13:00", "15:00-17:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Warranty",
+        "details": "30-day service warranty"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "service_id": "srv_1011",
+    "name": "Refrigerator Repair",
+    "description": "Fridge cooling, gas refill, and compressor repair services.",
+    "category": {
+      "category_id": "3",
+      "name": "Appliances"
+    },
+    "subcategory": {
+      "subcategory_id": "303",
+      "name": "Refrigerator"
+    },
+    "pricing": {
+      "base_price": 299.0,
+      "currency": "INR",
+      "base_duration_minutes": 40,
+      "rules": [
+        {
+          "rule_type": "INSPECTION",
+          "value": 299.0,
+          "notes": "Visit and inspection charges"
+        },
+        {
+          "rule_type": "GAS_REFILL",
+          "value": 1499.0,
+          "notes": "Charges for gas refill"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["Gas pressure meter", "Spanner set"],
+      "materials": ["Refrigerant gas", "Thermostat"]
+    },
+    "availability": [
+      {
+        "city_id": "11",
+        "city_name": "Delhi",
+        "time_slots": ["09:00-11:00", "13:00-15:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Warranty",
+        "details": "30-day service warranty"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "service_id": "srv_1012",
+    "name": "Massage for Men",
+    "description": "Full body relaxation massage with professional male therapist.",
+    "category": {
+      "category_id": "9",
+      "name": "Massage"
+    },
+    "subcategory": {
+      "subcategory_id": "901",
+      "name": "Relaxation"
+    },
+    "pricing": {
+      "base_price": 1299.0,
+      "currency": "INR",
+      "base_duration_minutes": 60,
+      "rules": [
+        {
+          "rule_type": "FULL_BODY",
+          "value": 1299.0,
+          "notes": "60 minutes massage"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["Massage table"],
+      "materials": ["Aroma oils", "Massage cream"]
+    },
+    "availability": [
+      {
+        "city_id": "31",
+        "city_name": "Mumbai",
+        "time_slots": ["12:00-14:00", "17:00-19:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Safety",
+        "details": "Verified professionals only"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "service_id": "srv_1013",
+    "name": "Massage for Women",
+    "description": "Professional relaxation massage at home by female therapist.",
+    "category": {
+      "category_id": "9",
+      "name": "Massage"
+    },
+    "subcategory": {
+      "subcategory_id": "902",
+      "name": "Relaxation"
+    },
+    "pricing": {
+      "base_price": 1399.0,
+      "currency": "INR",
+      "base_duration_minutes": 60,
+      "rules": [
+        {
+          "rule_type": "FULL_BODY",
+          "value": 1399.0,
+          "notes": "60 minutes massage"
+        },
+        {
+          "rule_type": "EXTENDED",
+          "value": 1999.0,
+          "notes": "90 minutes massage"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["Massage bed"],
+      "materials": ["Essential oils", "Towels"]
+    },
+    "availability": [
+      {
+        "city_id": "21",
+        "city_name": "Bangalore",
+        "time_slots": ["11:00-13:00", "17:00-19:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Safety",
+        "details": "Only female therapists for women"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "service_id": "srv_1014",
+    "name": "Full Home Deep Cleaning",
+    "description": "Complete deep cleaning of entire home including kitchen, bathrooms, and bedrooms.",
+    "category": {
+      "category_id": "2",
+      "name": "Cleaning"
+    },
+    "subcategory": {
+      "subcategory_id": "203",
+      "name": "Full Home"
+    },
+    "pricing": {
+      "base_price": 2499.0,
+      "currency": "INR",
+      "base_duration_minutes": 240,
+      "rules": [
+        {
+          "rule_type": "1BHK",
+          "value": 2499.0,
+          "notes": "Deep cleaning for 1BHK home"
+        },
+        {
+          "rule_type": "2BHK",
+          "value": 3499.0,
+          "notes": "Deep cleaning for 2BHK home"
+        },
+        {
+          "rule_type": "3BHK",
+          "value": 4499.0,
+          "notes": "Deep cleaning for 3BHK home"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["Vacuum cleaner", "Mop", "Scrubber"],
+      "materials": ["All-purpose cleaner", "Disinfectant"]
+    },
+    "availability": [
+      {
+        "city_id": "11",
+        "city_name": "Delhi",
+        "time_slots": ["09:00-13:00", "14:00-18:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Satisfaction",
+        "details": "Free re-clean if not satisfied within 24 hours"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "service_id": "srv_1015",
+    "name": "Car Interior Cleaning",
+    "description": "Vacuuming, shampooing, and interior detailing of car seats and carpets.",
+    "category": {
+      "category_id": "10",
+      "name": "Car Care"
+    },
+    "subcategory": {
+      "subcategory_id": "1001",
+      "name": "Interior Cleaning"
+    },
+    "pricing": {
+      "base_price": 699.0,
+      "currency": "INR",
+      "base_duration_minutes": 90,
+      "rules": [
+        {
+          "rule_type": "HATCHBACK",
+          "value": 699.0,
+          "notes": "Charges for hatchback"
+        },
+        {
+          "rule_type": "SEDAN",
+          "value": 899.0,
+          "notes": "Charges for sedan"
+        },
+        {
+          "rule_type": "SUV",
+          "value": 1099.0,
+          "notes": "Charges for SUV"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["Vacuum cleaner", "Foam sprayer"],
+      "materials": ["Shampoo liquid", "Air freshener"]
+    },
+    "availability": [
+      {
+        "city_id": "31",
+        "city_name": "Mumbai",
+        "time_slots": ["09:00-11:00", "15:00-17:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Satisfaction",
+        "details": "Re-clean if customer not satisfied"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "service_id": "srv_1016",
+    "name": "Microwave Repair",
+    "description": "Repair of heating issues, turntable malfunction, or display problems.",
+    "category": {
+      "category_id": "3",
+      "name": "Appliances"
+    },
+    "subcategory": {
+      "subcategory_id": "304",
+      "name": "Microwave"
+    },
+    "pricing": {
+      "base_price": 299.0,
+      "currency": "INR",
+      "base_duration_minutes": 40,
+      "rules": [
+        {
+          "rule_type": "INSPECTION",
+          "value": 299.0,
+          "notes": "Visit & inspection charges"
+        },
+        {
+          "rule_type": "REPAIR",
+          "value": null,
+          "notes": "Repair charges depend on issue"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["Multimeter", "Screwdriver set"],
+      "materials": ["Magnetron", "Fuse", "Control panel"]
+    },
+    "availability": [
+      {
+        "city_id": "21",
+        "city_name": "Bangalore",
+        "time_slots": ["12:00-14:00", "16:00-18:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Warranty",
+        "details": "15-day service warranty"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "service_id": "srv_1017",
+    "name": "TV Installation",
+    "description": "Wall-mounting and installation of LED/LCD TVs with safety check.",
+    "category": {
+      "category_id": "3",
+      "name": "Appliances"
+    },
+    "subcategory": {
+      "subcategory_id": "305",
+      "name": "Television"
+    },
+    "pricing": {
+      "base_price": 399.0,
+      "currency": "INR",
+      "base_duration_minutes": 45,
+      "rules": [
+        {
+          "rule_type": "UP_TO_43_INCH",
+          "value": 399.0,
+          "notes": "Installation charges for TV up to 43 inches"
+        },
+        {
+          "rule_type": "ABOVE_43_INCH",
+          "value": 599.0,
+          "notes": "Installation charges for TV above 43 inches"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["Drill machine", "Screwdriver"],
+      "materials": ["Wall bracket (extra if not provided by customer)"]
+    },
+    "availability": [
+      {
+        "city_id": "11",
+        "city_name": "Delhi",
+        "time_slots": ["10:00-12:00", "14:00-16:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Safety",
+        "details": "Mounting done with secure brackets"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "service_id": "srv_1018",
+    "name": "Kitchen Trolley Repair",
+    "description": "Repair of modular kitchen trolleys, hinges, and drawers.",
+    "category": {
+      "category_id": "11",
+      "name": "Carpentry"
+    },
+    "subcategory": {
+      "subcategory_id": "1101",
+      "name": "Kitchen Work"
+    },
+    "pricing": {
+      "base_price": 199.0,
+      "currency": "INR",
+      "base_duration_minutes": 30,
+      "rules": [
+        {
+          "rule_type": "FIXED",
+          "value": 199.0,
+          "notes": "Visit and repair charges"
+        },
+        {
+          "rule_type": "PARTS",
+          "value": null,
+          "notes": "Additional charges for new hinges/drawers"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["Drill machine", "Screwdriver"],
+      "materials": ["Hinges", "Drawer rollers"]
+    },
+    "availability": [
+      {
+        "city_id": "31",
+        "city_name": "Mumbai",
+        "time_slots": ["11:00-13:00", "15:00-17:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Warranty",
+        "details": "15-day service warranty"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "service_id": "srv_1019",
+    "name": "Water Tank Cleaning",
+    "description": "Mechanized cleaning of overhead and underground water tanks.",
+    "category": {
+      "category_id": "2",
+      "name": "Cleaning"
+    },
+    "subcategory": {
+      "subcategory_id": "204",
+      "name": "Tank Cleaning"
+    },
+    "pricing": {
+      "base_price": 899.0,
+      "currency": "INR",
+      "base_duration_minutes": 120,
+      "rules": [
+        {
+          "rule_type": "UP_TO_1000_LITERS",
+          "value": 899.0,
+          "notes": "For tanks up to 1000 liters"
+        },
+        {
+          "rule_type": "UP_TO_2000_LITERS",
+          "value": 1499.0,
+          "notes": "For tanks up to 2000 liters"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["High-pressure jet", "Scrubber"],
+      "materials": ["Disinfectant solution", "Bleach"]
+    },
+    "availability": [
+      {
+        "city_id": "21",
+        "city_name": "Bangalore",
+        "time_slots": ["09:00-11:00", "13:00-15:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Safety",
+        "details": "100% chemical-safe cleaning"
+      }
+    ],
+    "is_active": true
+  },
+  {
+    "service_id": "srv_1020",
+    "name": "RO Water Purifier Service",
+    "description": "Cleaning and filter replacement for RO water purifiers.",
+    "category": {
+      "category_id": "3",
+      "name": "Appliances"
+    },
+    "subcategory": {
+      "subcategory_id": "306",
+      "name": "RO Service"
+    },
+    "pricing": {
+      "base_price": 399.0,
+      "currency": "INR",
+      "base_duration_minutes": 40,
+      "rules": [
+        {
+          "rule_type": "SERVICE",
+          "value": 399.0,
+          "notes": "Standard service charge"
+        },
+        {
+          "rule_type": "FILTER_REPLACEMENT",
+          "value": null,
+          "notes": "Filter price extra if replaced"
+        }
+      ]
+    },
+    "requirements": {
+      "tools": ["Wrench", "Pressure gauge"],
+      "materials": ["RO filters", "Membrane"]
+    },
+    "availability": [
+      {
+        "city_id": "11",
+        "city_name": "Delhi",
+        "time_slots": ["10:00-12:00", "14:00-16:00"],
+        "is_available": true
+      }
+    ],
+    "policies": [
+      {
+        "policy_type": "Warranty",
+        "details": "15-day service warranty"
+      }
+    ],
+    "is_active": true
+  }
+]
